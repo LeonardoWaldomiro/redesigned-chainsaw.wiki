@@ -1,3 +1,2 @@
-![](https://prnt.sc/xoo7cl)
-
-![](https://prnt.sc/xonxyt)
+![](C:\Users\Leo\Downloads\download.png)
+![](C:\Users\Leo\Downloads\download1.png)
